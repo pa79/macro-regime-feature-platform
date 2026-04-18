@@ -1,0 +1,8 @@
+{
+  "mode": "demo",
+  "bronze_rows": 7644,
+  "silver_rows": 7644,
+  "gold_rows": 1850,
+  "warehouse_path": "/Users/prabinadhikari/portfolio-projects/macro-market-feature-store/warehouse/macro_market_feature_store.duckdb",
+  "gold_csv_path": "/Users/prabinadhikari/portfolio-projects/macro-market-feature-store/data/gold/macro_market_features.csv"
+}

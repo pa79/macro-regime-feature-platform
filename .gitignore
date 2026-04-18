@@ -1,0 +1,31 @@
+.DS_Store
+.pytest_cache/
+.ruff_cache/
+.coverage
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.duckdb.wal
+src/*.egg-info/
+src/**/*.egg-info/
+build/
+dist/
+
+# Runtime-generated data
+data/raw/*
+data/processed/*
+data/gold/*
+warehouse/*
+logs/*
+
+# Keep committed sample artifacts and folder markers
+!data/.gitkeep
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/gold/.gitkeep
+!warehouse/.gitkeep
+!logs/.gitkeep
+!examples/**
+
